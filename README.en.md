@@ -9,7 +9,7 @@
 | Module | Directory | Papers |
 | --- | --- | --- |
 | **Biomedical Engineering (BME)** | [bme/](bme/) | **9** |
-| **Artificial Intelligence (AI)** | [ai/](ai/) | 0 |
+| **Artificial Intelligence (AI)** | [ai/](ai/) | **1** |
 | **Neuroscience** | [neuroscience/](neuroscience/) | **2** |
 | **Biology** | [biology/](biology/) | **1** |
 
